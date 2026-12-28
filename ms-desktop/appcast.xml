@@ -3,13 +3,29 @@
     <channel>
         <title>Minesweeper</title>
         <item>
+            <title>1.0</title>
+            <pubDate>Mon, 28 Dec 2026 13:53:16 -0500</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://www.camerongoddard.com/ms-desktop/Minesweeper-1.0.html</sparkle:releaseNotesLink>
+            <enclosure url="https://www.camerongoddard.com/ms-desktop/Minesweeper-1.0.zip" length="4702521" type="application/octet-stream" sparkle:edSignature="qoGcjpOgqhkRIUGucEyYxCnkLgRU2LWSqS8+KquWt9u44Al+Fq1O77Gt8gvQv5hTy1ccwdOKjWva0/XWwmuCAg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://www.camerongoddard.com/ms-desktop/Minesweeper8-7.delta" sparkle:deltaFrom="7" length="2821522" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="858560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="o733arIpRlkTXXj8fRYBh+QhH/4Ga/xh9/wTx5MfRNF0jlx7cKfq8a+Z/oQi4EZWYaQOjDaz5mWRSL49pC4fBA=="/>
+                <enclosure url="https://www.camerongoddard.com/ms-desktop/Minesweeper8-6.delta" sparkle:deltaFrom="6" length="2851622" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="858560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="T4bm0fzFXst1Uax6BjKgYRzXknx2d1axax9Owip/WCK+eqIeYbTQsSxyQNwHbWGhfazpTjWCMwl66rHnEm6pDA=="/>
+                <enclosure url="https://www.camerongoddard.com/ms-desktop/Minesweeper8-5.delta" sparkle:deltaFrom="5" length="2852822" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="858560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="HdxBtcuMrk8dIqP8udSsuwD2v4481uEF/bgXXh0yIOxVE7zSqhzikMecQpGAlqeu/fQ9VdZ2y8FcFJyIgR31Bg=="/>
+                <enclosure url="https://www.camerongoddard.com/ms-desktop/Minesweeper8-4.delta" sparkle:deltaFrom="4" length="2982622" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="846480" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="hYK1mLSHhwk41rBfzaSlIvOMJTEoQD7GEwRF8hk3WKd7wnFxJaHngWq9VeXp41NVb8Yq9AYjEF1L8N7dyylrDA=="/>
+                <enclosure url="https://www.camerongoddard.com/ms-desktop/Minesweeper8-3.delta" sparkle:deltaFrom="3" length="3019146" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862928" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="6AGIPCI2zZoVF6xeOIQdRfHJQmVlXwQpq+Pnioq70YD21NesAbW64ZPYNq+fhtUFu4W+uq/UIwZ/NGuOX3o8Cg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.5.2</title>
             <pubDate>Sat, 10 Jan 2026 12:43:11 -0800</pubDate>
             <sparkle:version>7</sparkle:version>
             <sparkle:shortVersionString>0.5.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:fullReleaseNotesLink>https://www.camerongoddard.com/ms-desktop/release_notes.html</sparkle:fullReleaseNotesLink>
-            <enclosure url="https://github.com/cameron-goddard/Minesweeper-Desktop/releases/download/v0.5.2/Minesweeper-0.5.2.zip" length="4303878" type="application/octet-stream" sparkle:edSignature="HYawYh9u59NMw9INKteYgXDTHWzIcRhw4+9xdfwY288sVLv/79mSasJc6/NruhxteOeYoSpqeJ0epr875ndMDg=="/>
+            <enclosure url="https://www.camerongoddard.com/ms-desktop/Minesweeper-0.5.2.zip" length="4303878" type="application/octet-stream" sparkle:edSignature="HYawYh9u59NMw9INKteYgXDTHWzIcRhw4+9xdfwY288sVLv/79mSasJc6/NruhxteOeYoSpqeJ0epr875ndMDg=="/>
             <sparkle:deltas>
                 <enclosure url="https://www.camerongoddard.com/ms-desktop/Minesweeper7-6.delta" sparkle:deltaFrom="6" length="1446670" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="858560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="H2xzTwOh6qxLsyGaxsIfcTE2MqLQbOuawCEiLvBDFCvtBJmNrMsaXCY3FLPycmAyzw4th2ykthXtZS+IjoaeDg=="/>
                 <enclosure url="https://www.camerongoddard.com/ms-desktop/Minesweeper7-5.delta" sparkle:deltaFrom="5" length="1447750" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="858560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7u+tynze2NSkGVI/MgeowRHXspcAe8UeEp/+o/cPBEjAq5rewrUq8G0gbVuRyOTrZjmIPGLrexqA9ujNUL5uBA=="/>
@@ -26,7 +42,7 @@
             <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:fullReleaseNotesLink>https://www.camerongoddard.com/ms-desktop/release_notes.html</sparkle:fullReleaseNotesLink>
-            <enclosure url="https://github.com/cameron-goddard/Minesweeper-Desktop/releases/download/v0.5.1/Minesweeper-0.5.1.zip" length="4161722" type="application/octet-stream" sparkle:edSignature="eC0yAd2piMKEkvVz+zAg5v9Ey4WVc2pRerq1/4Js+csIShD7NYOiZvfG/Kk0eTtoR5H0Dk2G//K2AkUWzl3HCg=="/>
+            <enclosure url="https://www.camerongoddard.com/ms-desktop/Minesweeper-0.5.1.zip" length="4161722" type="application/octet-stream" sparkle:edSignature="eC0yAd2piMKEkvVz+zAg5v9Ey4WVc2pRerq1/4Js+csIShD7NYOiZvfG/Kk0eTtoR5H0Dk2G//K2AkUWzl3HCg=="/>
             <sparkle:deltas>
                 <enclosure url="https://www.camerongoddard.com/ms-desktop/Minesweeper6-5.delta" sparkle:deltaFrom="5" length="102786" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="858560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hUsSYApRYbJoASvbTyzCjHDPDnnQF+5PRujeUYyuvH79usB+G2eBmnBTkT4cWLu1wGmaiYXRua2Bm0AaCN3IAA=="/>
                 <enclosure url="https://www.camerongoddard.com/ms-desktop/Minesweeper6-4.delta" sparkle:deltaFrom="4" length="2611802" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="846480" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="rIdK4FxyNZL4LSVyKt2EjZTkfh/xiFdDq0kGsp/g4S1mFevz1mOIzZbyC8iccHp0sAnyEmadHWVccjQNNpvcCA=="/>
@@ -43,7 +59,7 @@
             <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:fullReleaseNotesLink>https://www.camerongoddard.com/ms-desktop/release_notes.html</sparkle:fullReleaseNotesLink>
-            <enclosure url="https://github.com/cameron-goddard/Minesweeper-Desktop/releases/download/v0.5.0/Minesweeper-0.5.0.zip" length="4229501" type="application/octet-stream" sparkle:edSignature="bjPz3H9hIiNAumnW+3lur63AZV2FMUix15kdPJva2ykgtTfP4/dxiD6ApAzu3u1cl5KrHS0WoPYbBc3f5DCVDg=="/>
+            <enclosure url="https://www.camerongoddard.com/ms-desktop/Minesweeper-0.5.0.zip" length="4229501" type="application/octet-stream" sparkle:edSignature="bjPz3H9hIiNAumnW+3lur63AZV2FMUix15kdPJva2ykgtTfP4/dxiD6ApAzu3u1cl5KrHS0WoPYbBc3f5DCVDg=="/>
             <sparkle:deltas>
                 <enclosure url="https://www.camerongoddard.com/ms-desktop/Minesweeper5-4.delta" sparkle:deltaFrom="4" length="2609826" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="846480" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="keZ77gqLjuJf9JXbGxdWDylwOdNgQzfbEtMdl5uV7GKokr/P4pxZXJly9tbrIha40F0V4NMOFYcWGGF6TpqyDg=="/>
                 <enclosure url="https://www.camerongoddard.com/ms-desktop/Minesweeper5-3.delta" sparkle:deltaFrom="3" length="2736174" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862928" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="fmPNMGYiVnYgBvRj1oJ1CNQUH8RD71f3slPdkxHEiE8VitsGKytUQRreUGc7hNUdzbKyfc7JCLfnG2ZL3TNxCg=="/>
@@ -59,11 +75,11 @@
             <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <sparkle:fullReleaseNotesLink>https://www.camerongoddard.com/ms-desktop/release_notes.html</sparkle:fullReleaseNotesLink>
-            <enclosure url="https://github.com/cameron-goddard/Minesweeper-Desktop/releases/download/v0.4.0/Minesweeper-0.4.0.zip" length="3373283" type="application/octet-stream" sparkle:edSignature="kl516IToWNEj0Vpcpkn1vZRnNOdkP4vBkP5oLZpINilb0mgGvJGMs9VDbEw3H8rxmDJuVE7Q6rGJNtF1la4TDQ=="/>
+            <enclosure url="https://www.camerongoddard.com/ms-desktop/Minesweeper-0.4.0.zip" length="3373283" type="application/octet-stream" sparkle:edSignature="kl516IToWNEj0Vpcpkn1vZRnNOdkP4vBkP5oLZpINilb0mgGvJGMs9VDbEw3H8rxmDJuVE7Q6rGJNtF1la4TDQ=="/>
             <sparkle:deltas>
                 <enclosure url="https://www.camerongoddard.com/ms-desktop/Minesweeper4-3.delta" sparkle:deltaFrom="3" length="650958" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862928" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="sdbH+QfgNPpFi2r3fIlol+fe08HPw9LxOKcS4A8ScWY64OOicptEO8F/c22ppGlVIWbKagjXQwaSOGImYGpjAQ=="/>
-                <enclosure url="https://www.camerongoddard.com/ms-desktop/Minesweeper4-1.delta" sparkle:deltaFrom="1" length="1594894" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="863184" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="sVx/6qWzIydd7G3RUqVI1npCGzjDFo6mYJpw1+4dXxr3tOMAe4w1oGnsk1+LVhVzC1rR/AXAa0lgEESzhy0nCw=="/>
                 <enclosure url="https://www.camerongoddard.com/ms-desktop/Minesweeper4-2.delta" sparkle:deltaFrom="2" length="1588334" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="863184" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="1vxk9usO6NN7K6Lkvz/lppoyhzq5jmIx9gASm0U1CSS6yODwkPFrBlngvDSl6/RQdFCNh0ArL5F5L437L2BQBw=="/>
+                <enclosure url="https://www.camerongoddard.com/ms-desktop/Minesweeper4-1.delta" sparkle:deltaFrom="1" length="1594894" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="863184" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="sVx/6qWzIydd7G3RUqVI1npCGzjDFo6mYJpw1+4dXxr3tOMAe4w1oGnsk1+LVhVzC1rR/AXAa0lgEESzhy0nCw=="/>
             </sparkle:deltas>
             <sparkle:releaseNotesLink>https://www.camerongoddard.com/ms-desktop/Minesweeper-0.4.0.html</sparkle:releaseNotesLink>
         </item>
@@ -74,7 +90,7 @@
             <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <sparkle:fullReleaseNotesLink>https://www.camerongoddard.com/ms-desktop/release_notes.html</sparkle:fullReleaseNotesLink>
-            <enclosure url="https://github.com/cameron-goddard/Minesweeper-Desktop/releases/download/v0.3.0/Minesweeper-0.3.0.zip" length="3283691" type="application/octet-stream" sparkle:edSignature="5AmC0OqCpsp4ffcsSQDD2noH7iDHQUctJOgyMxON3jbHHpZQpSvdMuAi2tA+H6INjLfCdzt+0RYzMZ/C2wgtAw=="/>
+            <enclosure url="https://www.camerongoddard.com/ms-desktop/Minesweeper-0.3.0.zip" length="3283691" type="application/octet-stream" sparkle:edSignature="5AmC0OqCpsp4ffcsSQDD2noH7iDHQUctJOgyMxON3jbHHpZQpSvdMuAi2tA+H6INjLfCdzt+0RYzMZ/C2wgtAw=="/>
             <sparkle:deltas>
                 <enclosure url="https://www.camerongoddard.com/ms-desktop/Minesweeper3-2.delta" sparkle:deltaFrom="2" length="1269890" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="863184" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="nc2SGoExKBWH88IM+boqMG4jjnHNPYtorINgo9UWrn3rd7xZVGU/UImMSNIrik6vFPQAviPm53MCtbrZhpK1CQ=="/>
                 <enclosure url="https://www.camerongoddard.com/ms-desktop/Minesweeper3-1.delta" sparkle:deltaFrom="1" length="1282326" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="863184" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="t+3sWIXyqdpxjnhmLEQw0h17yWonbzPKWqPF54ROdHofFjttD5tc4/Abas+hsWZgUs/2MQVDIDW7N50HcOuPBw=="/>
@@ -88,7 +104,7 @@
             <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <sparkle:fullReleaseNotesLink>https://www.camerongoddard.com/ms-desktop/release_notes.html</sparkle:fullReleaseNotesLink>
-            <enclosure url="https://github.com/cameron-goddard/Minesweeper-Desktop/releases/download/v0.2.0/Minesweeper-0.2.0.zip" length="2095486" type="application/octet-stream" sparkle:edSignature="aaWqspL8rjYGcdSbBZ2lXs7msmLoqm8hA2GmLEVHVYAAiFdvz++9Nrh39Q8SjZO1QyOoRRbo0bI3h92PdjEuCQ=="/>
+            <enclosure url="https://www.camerongoddard.com/ms-desktop/Minesweeper-0.2.0.zip" length="2095486" type="application/octet-stream" sparkle:edSignature="aaWqspL8rjYGcdSbBZ2lXs7msmLoqm8hA2GmLEVHVYAAiFdvz++9Nrh39Q8SjZO1QyOoRRbo0bI3h92PdjEuCQ=="/>
             <sparkle:deltas>
                 <enclosure url="https://www.camerongoddard.com/ms-desktop/Minesweeper2-1.delta" sparkle:deltaFrom="1" length="106354" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="863184" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="JDWAXoE2cFDfk7dgpxIPGGrlssGsn49VP3gNt1NP2w+XSy1ITbJHhtFkob/nNAEod5szAn2u3QHS7bJ80ezTAw=="/>
             </sparkle:deltas>
